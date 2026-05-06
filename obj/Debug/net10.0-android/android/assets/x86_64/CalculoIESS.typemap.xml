@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="CalculoIESS" mvid="0ab84cc529d44c9d96ee2ef048a297df">
+  <java-to-managed>
+    <entry java-name="crc6454aeafe636ee36b7/MainActivity" managed-name="CalculoIESS.MainActivity, CalculoIESS" managed-type-token-id="33554441" />
+    <entry java-name="crc6454aeafe636ee36b7/MainApplication" managed-name="CalculoIESS.MainApplication, CalculoIESS" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6454aeafe636ee36b7/MainActivity" managed-name="CalculoIESS.MainActivity, CalculoIESS" managed-type-token-id="33554441" />
+    <entry java-name="crc6454aeafe636ee36b7/MainApplication" managed-name="CalculoIESS.MainApplication, CalculoIESS" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>
